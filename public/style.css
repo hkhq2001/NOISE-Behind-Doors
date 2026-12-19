@@ -275,3 +275,52 @@ body.behind-doors{background:#05090e;color:#e7edf0}
 @media(max-width:850px){.gate-screen{grid-template-columns:1fr}.palace-scene{height:490px}}
 @media(max-width:560px){.palace-scene{height:390px;min-height:350px}.grand-door{left:31%;right:31%}.shadow-figure{height:48vh;width:19vw}}
 @media(prefers-reduced-motion:reduce){.shadow-figure,.fog,.floor-mist,.palace-haze,.light-beam{animation:none!important}}
+
+
+/* NOISE haunted photo backgrounds */
+.world{
+  background:
+    linear-gradient(180deg,rgba(4,5,8,.30),rgba(4,5,8,.72)),
+    url('/IMG_4477.jpeg') center 43%/cover no-repeat,
+    #08090b;
+}
+.world .architecture{opacity:.12}
+.gate-screen{
+  position:relative;
+  isolation:isolate;
+  background:linear-gradient(90deg,rgba(5,6,9,.92) 0%,rgba(5,6,9,.68) 48%,rgba(5,6,9,.22) 100%),
+    url('/IMG_4477.jpeg') center 42%/cover no-repeat;
+}
+.gate-screen .palace-scene{display:none}
+.game-screen{
+  position:relative;
+  isolation:isolate;
+}
+.game-screen::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  background:
+    linear-gradient(180deg,rgba(5,6,9,.78),rgba(5,6,9,.68)),
+    url('/IMG_4473.jpeg') center 36%/cover fixed no-repeat;
+  pointer-events:none;
+}
+.game-screen .workspace,
+.game-screen .game-heading{position:relative}
+.game-screen .settings,
+.game-screen .doors,
+.game-screen .status-strip{backdrop-filter:blur(8px)}
+.shadow-figure{opacity:.0;animation:noiseShadow 17s ease-in-out infinite}
+.shadow-right{animation-delay:8s}
+@keyframes noiseShadow{
+  0%,13%,100%{opacity:0;transform:translateX(0) scale(.96)}
+  18%,27%{opacity:.22;transform:translateX(-8px) scale(1)}
+  32%,58%{opacity:0}
+  64%,72%{opacity:.12;transform:translateX(7px) scale(1.02)}
+  78%{opacity:0}
+}
+@media(max-width:700px){
+  .gate-screen{background-position:54% center}
+  .game-screen::before{background-attachment:scroll;background-position:center top}
+}
