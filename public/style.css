@@ -324,3 +324,15 @@ body.behind-doors{background:#05090e;color:#e7edf0}
   .gate-screen{background-position:54% center}
   .game-screen::before{background-attachment:scroll;background-position:center top}
 }
+
+
+/* REAL PHOTO BACKGROUNDS — served from the repository's public raw assets */
+.gate-screen .palace-scene{
+ background-image:linear-gradient(180deg,#05080b55,#05060899),url("https://raw.githubusercontent.com/hkhq2001/NOISE-Behind-Doors/main/IMG_4477.jpeg")!important;
+ background-size:cover!important;background-position:center 48%!important;background-repeat:no-repeat!important;
+}
+.gate-screen .palace-scene:before{background:linear-gradient(90deg,#02040688,transparent 22%,transparent 78%,#02040688),linear-gradient(0deg,#03040588,transparent 55%,#03040544)!important}
+.gate-screen .palace-scene:after{background:linear-gradient(0deg,#03040566,transparent 40%,#02040644)!important}
+.game-screen{position:relative;isolation:isolate;}
+.game-screen:before{content:"";position:absolute;z-index:-1;inset:0;pointer-events:none;border:1px solid #9eb6c044;background:linear-gradient(180deg,#05090dbb,#05090d77 35%,#05090dbb),url("https://raw.githubusercontent.com/hkhq2001/NOISE-Behind-Doors/main/IMG_4473.jpeg") center 42%/cover no-repeat;opacity:.82;}
+.game-screen .workspace{background:linear-gradient(145deg,#101a20eF,#071017ed);backdrop-filter:blur(5px);}
