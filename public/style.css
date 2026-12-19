@@ -160,3 +160,10 @@ footer{max-width:1440px;margin:auto;padding:18px clamp(18px,5vw,76px) 25px;displ
 .eliminationCard{display:flex;flex-direction:column;align-items:center;text-align:center}
 @keyframes mystery-figure-enter{0%{opacity:0;transform:translateY(24px) scale(.88);filter:brightness(0) blur(8px)}65%{opacity:1;filter:brightness(.75) blur(0)}100%{opacity:1;transform:translateY(0) scale(1);filter:brightness(.9) drop-shadow(0 0 22px #d00022aa)}}
 @media(max-width:560px){.elimination-figure{width:min(70vw,260px);height:min(42vh,280px)}}
+
+/* Make the uploaded figure unmistakably visible during elimination. */
+.elimination-figure{width:min(82vw,440px)!important;height:min(62vh,480px)!important;max-height:62vh!important;object-fit:contain!important;object-position:center center!important;opacity:1!important;visibility:visible!important;filter:brightness(1.12) contrast(1.12) drop-shadow(0 0 26px #e00028)!important;animation:mystery-figure-clear 1s ease-out both!important;position:relative;z-index:2}
+.eliminationCard{width:min(92vw,620px)!important;max-height:94vh;overflow-y:auto}
+.eliminationCard .eyebrow,.eliminationCard h2,.eliminationCard p,.elimination-brand{position:relative;z-index:3}
+@keyframes mystery-figure-clear{0%{opacity:0;transform:scale(.92);filter:brightness(.35) blur(2px)}55%{opacity:1;filter:brightness(1.2) contrast(1.15)}100%{opacity:1;transform:scale(1);filter:brightness(1.12) contrast(1.12) drop-shadow(0 0 26px #e00028)}}
+@media(max-width:560px){.elimination-figure{width:min(88vw,380px)!important;height:min(56vh,390px)!important}}
