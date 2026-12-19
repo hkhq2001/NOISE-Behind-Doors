@@ -133,9 +133,9 @@ footer{max-width:1440px;margin:auto;padding:18px clamp(18px,5vw,76px) 25px;displ
 
 
 /* Shared uploaded door photograph on every selectable door */
-.door{background:linear-gradient(180deg,#07101822,#02060999),url("https://raw.githubusercontent.com/hkhq2001/NOISE-Behind-Doors/main/public/IMG_4478.jpeg") center 42%/cover no-repeat!important;border:1px solid #9bb4be!important;box-shadow:inset 0 0 0 5px #071018,inset 0 0 0 7px #a9c3ce66,0 14px 28px #000b!important}
+.door{background:linear-gradient(180deg,#07101822,#02060999),url("/IMG_4478.jpeg") center 42%/cover no-repeat!important;border:1px solid #9bb4be!important;box-shadow:inset 0 0 0 5px #071018,inset 0 0 0 7px #a9c3ce66,0 14px 28px #000b!important}
 .door-frame{position:absolute;inset:10px 13px 43px;padding:7px;border:2px solid #a9c3ce;background:linear-gradient(135deg,#d5e4e733,#07101899);box-shadow:0 0 0 2px #101c22,0 0 18px #000,inset 0 0 16px #000;overflow:hidden;pointer-events:none}
-.door-leaf{position:relative;display:block;width:100%;height:100%;transform-origin:left center;transform-style:preserve-3d;background:linear-gradient(90deg,#02060944,#02060911 22%,#02060955),url("https://raw.githubusercontent.com/hkhq2001/NOISE-Behind-Doors/main/public/IMG_4478.jpeg") center/cover no-repeat;border:2px solid #536e79;box-shadow:inset 0 0 0 5px #081117,inset 0 0 0 7px #a9c3ce55,inset 0 0 28px #000}
+.door-leaf{position:relative;display:block;width:100%;height:100%;transform-origin:left center;transform-style:preserve-3d;background:linear-gradient(90deg,#02060944,#02060911 22%,#02060955),url("/IMG_4478.jpeg") center/cover no-repeat;border:2px solid #536e79;box-shadow:inset 0 0 0 5px #081117,inset 0 0 0 7px #a9c3ce55,inset 0 0 28px #000}
 .door-panel{position:absolute;inset:10% 13%;border:1px solid #d3e2e755;box-shadow:inset 0 0 0 5px #0003,inset 0 0 0 6px #c5d9df44,0 0 12px #0008}
 .door-knocker{position:absolute;right:12%;top:48%;width:11px;height:17px;border:2px solid #c7d7dc;border-radius:50%;box-shadow:0 0 8px #d8e7eb88}
 .door strong,.door small{z-index:2;text-shadow:0 2px 8px #000,0 0 12px #000}
