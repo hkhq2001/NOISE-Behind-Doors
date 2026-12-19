@@ -56,3 +56,23 @@ footer{max-width:1440px;margin:auto;padding:18px clamp(18px,5vw,76px) 25px;displ
 @media(max-width:850px){.gate-screen{grid-template-columns:1fr;gap:22px;padding-top:35px}.palace-scene{height:460px;min-height:360px;max-width:700px;width:100%;margin:auto;grid-row:1}.gate-copy{grid-row:2;max-width:650px;margin:auto;width:100%}.gate-copy h1{font-size:88px}.settings{grid-template-columns:repeat(2,minmax(0,1fr))}.workspace-intro{align-items:start;flex-direction:column;gap:8px}}
 @media(max-width:560px){.topbar{height:70px;padding:0 16px}.brand-word{font-size:16px}.signal{display:none}.header-tools{gap:8px}.sound-toggle{padding:7px 10px;font-size:10px}main{padding:0 15px}.gate-screen{padding:22px 0 34px;min-height:auto}.palace-scene{height:350px;min-height:320px}.gate-copy h1{font-size:75px;margin:15px 0}.tagline{font-size:16px;margin-bottom:23px}.entry-card{padding:17px}.game-screen{padding:28px 0 42px}.game-heading{align-items:center;gap:10px}.game-heading h1{font-size:34px}.round-clock{gap:8px;padding:8px 9px}.round-clock strong{font-size:21px}.workspace{padding:16px}.workspace-intro h2{font-size:21px}.doors{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.door{min-height:160px}.settings{grid-template-columns:1fr 1fr;gap:9px}.settings label{font-size:10px}.settings input{padding:11px 9px}.settings .secondary-action{grid-column:1/-1}.admin-add{flex-direction:column}.actions>*{flex:1 1 100%}.admin-stats{grid-template-columns:1fr}.admin-stats>h3{grid-column:1}footer{padding:16px;gap:12px;font-size:8px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+
+
+/* Haunted atmosphere: denser drifting fog and visible moving human silhouettes */
+.world{background-image:linear-gradient(180deg,#02060988,#030609cc),url("https://raw.githubusercontent.com/hkhq2001/NOISE-Behind-Doors/main/IMG_4477.jpeg")}
+.fog{height:38vh;filter:blur(48px);background:radial-gradient(ellipse at center,#dce8ed55 0%,#aebfc82b 34%,transparent 73%);mix-blend-mode:screen}
+.fog-one{bottom:-2%;opacity:.92;animation:fog-dense-a 19s ease-in-out infinite alternate}
+.fog-two{bottom:12%;height:42vh;opacity:.72;animation:fog-dense-b 27s ease-in-out infinite alternate}
+.fog-three{top:26%;height:34vh;opacity:.5;animation:fog-dense-a 33s ease-in-out infinite alternate-reverse}
+.floor-mist{height:43%;opacity:.9;filter:blur(34px);background:radial-gradient(ellipse at 50% 100%,#d8e5eb66 0%,#9eafb92e 42%,transparent 74%);animation:fog-dense-b 22s ease-in-out infinite alternate}
+.shadow-figure{width:clamp(105px,14vw,220px);height:72vh;bottom:3%;opacity:0;filter:blur(5px);background:linear-gradient(90deg,transparent 5%,#010305 27%,#020406 70%,transparent 96%);clip-path:polygon(39% 0,61% 0,68% 7%,70% 17%,79% 23%,74% 31%,68% 35%,72% 48%,82% 100%,53% 100%,49% 59%,44% 100%,16% 100%,29% 48%,31% 35%,22% 29%,27% 21%,32% 16%,33% 7%);filter:blur(4px) drop-shadow(0 0 22px #000)}
+.shadow-left{left:-18%;animation:figure-cross-left 29s ease-in-out infinite}
+.shadow-right{right:-18%;transform:scaleX(-1);animation:figure-cross-right 36s ease-in-out 8s infinite}
+.shadow-figure:after{content:"";position:absolute;left:35%;top:2%;width:30%;height:16%;border-radius:48% 48% 42% 42%;background:#010203;filter:blur(8px)}
+.world:before{content:"";position:absolute;z-index:1;inset:0;pointer-events:none;background:linear-gradient(180deg,#02060922 30%,#c7d5dc12 70%,#dbe5e922);animation:mist-pulse 11s ease-in-out infinite alternate}
+@keyframes fog-dense-a{0%{transform:translate3d(-12%,8px,0) scale(.92)}100%{transform:translate3d(15%,-28px,0) scale(1.22)}}
+@keyframes fog-dense-b{0%{transform:translate3d(13%,0,0) scale(1.12)}100%{transform:translate3d(-16%,-24px,0) scale(.9)}}
+@keyframes figure-cross-left{0%,8%{opacity:0;transform:translateX(0) scale(.86)}18%,34%{opacity:.48}55%{opacity:.2;transform:translateX(75vw) scale(1.04)}68%,100%{opacity:0;transform:translateX(110vw) scale(1.08)}}
+@keyframes figure-cross-right{0%,10%{opacity:0;transform:scaleX(-1) translateX(0) scale(.9)}22%,38%{opacity:.42}62%{opacity:.16;transform:scaleX(-1) translateX(70vw) scale(1.05)}78%,100%{opacity:0;transform:scaleX(-1) translateX(105vw) scale(1.1)}}
+@keyframes mist-pulse{from{opacity:.2}to{opacity:.72}}
+@media(prefers-reduced-motion:reduce){.fog,.floor-mist,.shadow-figure,.world:before{animation:none!important}}
