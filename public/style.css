@@ -152,3 +152,11 @@ footer{max-width:1440px;margin:auto;padding:18px clamp(18px,5vw,76px) 25px;displ
 .door>strong,.door>small{z-index:3!important;text-shadow:0 2px 8px #000,0 0 12px #000!important}
 .shadow-figure,.shadow-left,.shadow-right{display:none!important;animation:none!important}
 #eliminationText{font-family:'Amiri',serif!important;font-size:48px!important;font-weight:700!important;letter-spacing:0!important;display:inline-block;transform:rotate(-4deg);color:#d51b35!important;text-shadow:2px 0 #65000c,-2px 0 #65000c,0 3px #380008,0 0 12px #ff203b,0 0 28px #a00018!important;filter:drop-shadow(2px 2px 0 #250006)}
+
+
+/* Uploaded mysterious figure appears only in the elimination overlay. */
+.elimination:before{display:none!important}
+.elimination-figure{display:block;width:min(64vw,300px);height:min(48vh,340px);object-fit:contain;object-position:center bottom;margin:8px auto 12px;filter:drop-shadow(0 0 22px #d00022aa);animation:mystery-figure-enter 1.1s ease-out both}
+.eliminationCard{display:flex;flex-direction:column;align-items:center;text-align:center}
+@keyframes mystery-figure-enter{0%{opacity:0;transform:translateY(24px) scale(.88);filter:brightness(0) blur(8px)}65%{opacity:1;filter:brightness(.75) blur(0)}100%{opacity:1;transform:translateY(0) scale(1);filter:brightness(.9) drop-shadow(0 0 22px #d00022aa)}}
+@media(max-width:560px){.elimination-figure{width:min(70vw,260px);height:min(42vh,280px)}}
