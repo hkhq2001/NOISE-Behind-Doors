@@ -112,3 +112,21 @@ footer{max-width:1440px;margin:auto;padding:18px clamp(18px,5vw,76px) 25px;displ
 @keyframes elimination-card{0%{transform:scale(.72) rotateX(16deg);opacity:0;filter:blur(8px)}65%{transform:scale(1.04);opacity:1;filter:blur(0)}100%{transform:scale(1)}}
 @media(max-width:560px){.door{min-height:190px}.door-frame{inset:12px 13px 44px}.door-leaf:before,.door-leaf:after{left:10%;right:10%}}
 @media(prefers-reduced-motion:reduce){.door-leaf,.door-announcement,.eliminationCard{transition:none!important;animation:none!important}}
+
+
+/* Red flash, sealed-door survival and mysterious figure elimination sequence */
+.door-announcement.seal{color:#fff;border-color:#ff4545;background:radial-gradient(ellipse,#4b080df7 0%,#180307f8 58%,#050306fa 100%);box-shadow:0 0 0 5px #120307dd,0 0 100px #ff1010aa,inset 0 0 45px #f11a1a55;animation:seal-red-flash .72s steps(2,end) 2}
+.door-announcement.seal strong{white-space:pre-line;color:#fff;font-size:27px;line-height:1.7;text-shadow:0 0 12px #ff3333,0 0 30px #f00}
+.door-announcement.seal .fx-rune{color:#ff2929;text-shadow:0 0 28px #f00}
+.door-announcement.seal:before{border-color:#ff333388;box-shadow:0 0 35px #f00;animation:seal-ring .8s ease-out infinite}
+.elimination{overflow:hidden;background:radial-gradient(ellipse at 50% 40%,#65050df5 0%,#210208fa 42%,#030204 100%);animation:elim-red-pulse .42s steps(2,end) 3}
+.elimination:before{content:"";position:absolute;z-index:0;left:50%;top:5%;width:min(52vw,390px);height:78%;transform:translateX(-50%);opacity:0;background:linear-gradient(180deg,#020102 0 18%,transparent 19%),radial-gradient(ellipse at 50% 15%,#010101 0 13%,transparent 14%),linear-gradient(90deg,transparent 12%,#010102 30%,#030204 70%,transparent 88%);clip-path:polygon(39% 0,61% 0,69% 9%,67% 19%,77% 25%,71% 35%,67% 39%,75% 100%,53% 100%,50% 58%,43% 100%,20% 100%,31% 42%,27% 34%,21% 27%,31% 20%,31% 9%);filter:blur(3px) drop-shadow(0 0 28px #f00000);animation:ghost-reveal 3.2s ease-out forwards}
+.eliminationCard{z-index:1;background:linear-gradient(160deg,#28070cf2,#090306f5);border:1px solid #a51b28;box-shadow:0 0 100px #f0000055,inset 0 0 35px #7b071c44}
+.eliminationCard h2{color:#fff;text-shadow:0 0 9px #ff2020,0 0 24px #e00018;letter-spacing:.3px}
+#eliminationText{font-family:Georgia,serif;font-size:32px;font-weight:900;letter-spacing:8px;color:#b20b20;text-shadow:0 2px 0 #350008,0 5px 0 #5c0612,0 0 15px #ff001e,0 0 32px #b00016;animation:blood-title 1.2s ease-in-out infinite alternate}
+.elimination-brand{color:#d38b91}
+@keyframes seal-red-flash{0%,100%{filter:brightness(1)}50%{filter:brightness(2.8);box-shadow:0 0 140px #f00,inset 0 0 70px #f00}}
+@keyframes elim-red-pulse{0%,100%{filter:brightness(.8)}35%{filter:brightness(2.5)}55%{filter:brightness(1.25)}}
+@keyframes ghost-reveal{0%{opacity:0;transform:translate(-50%,25px) scale(.72)}25%{opacity:.92}55%{opacity:.85;transform:translate(-50%,0) scale(1)}100%{opacity:.48;transform:translate(-50%,0) scale(1.04)}}
+@keyframes blood-title{from{filter:drop-shadow(0 0 4px #f00);transform:translateY(-1px)}to{filter:drop-shadow(0 0 18px #f00);transform:translateY(2px)}}
+@media(prefers-reduced-motion:reduce){.elimination:before{animation:none;opacity:.5}}
