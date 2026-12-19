@@ -142,3 +142,13 @@ footer{max-width:1440px;margin:auto;padding:18px clamp(18px,5vw,76px) 25px;displ
 .door.chosen .door-leaf{filter:brightness(1.2);box-shadow:inset 0 0 0 5px #081117,inset 0 0 0 7px #d8e8edaa,0 0 22px #b9d1da99}
 .door.sealed .door-leaf{filter:brightness(.35) grayscale(.7)}
 @media(max-width:560px){.door-frame{inset:8px 9px 42px}}
+
+
+/* Final door-photo treatment: remove the previous wooden-door construction. */
+.door{background:linear-gradient(180deg,#07101810,#02060955),url("/IMG_4478.jpeg") center/cover no-repeat!important;border:1px solid #a9c3ce!important;box-shadow:0 0 0 4px #071018,inset 0 0 24px #0008,0 14px 28px #000b!important}
+.door:before,.door:after{display:none!important}
+.door-frame{inset:7px 9px 44px!important;padding:0!important;border:2px solid #b7cbd2!important;background:transparent!important;box-shadow:inset 0 0 0 3px #07101888,0 0 12px #000!important}
+.door-leaf,.door-panel,.door-knocker{display:none!important}
+.door>strong,.door>small{z-index:3!important;text-shadow:0 2px 8px #000,0 0 12px #000!important}
+.shadow-figure,.shadow-left,.shadow-right{display:none!important;animation:none!important}
+#eliminationText{font-family:'Amiri',serif!important;font-size:48px!important;font-weight:700!important;letter-spacing:0!important;display:inline-block;transform:rotate(-4deg);color:#d51b35!important;text-shadow:2px 0 #65000c,-2px 0 #65000c,0 3px #380008,0 0 12px #ff203b,0 0 28px #a00018!important;filter:drop-shadow(2px 2px 0 #250006)}
