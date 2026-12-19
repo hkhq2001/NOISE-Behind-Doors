@@ -222,3 +222,7 @@ body.cinematic-door-shake{animation:cinema-camera-impact .72s ease-out}
 @keyframes cinema-camera-impact{0%,100%{transform:translate3d(0,0,0)}18%{transform:translate3d(-5px,2px,0)}36%{transform:translate3d(4px,-2px,0)}54%{transform:translate3d(-3px,1px,0)}72%{transform:translate3d(2px,0,0)}}
 @media(max-width:560px){.cinematic-seal .seal-door{inset:13% 7% 28%}.cinematic-seal .seal-copy{bottom:8vh}.cinematic-seal .seal-copy strong{font-size:clamp(26px,8vw,38px)}}
 @media(prefers-reduced-motion:reduce){.cinematic-seal.show *,.cinematic-seal.show,.cinematic-door-shake{animation-duration:.01ms!important;animation-iteration-count:1!important}}
+
+
+/* Critical: keep the elimination overlay hidden until the game explicitly triggers it. */
+.elimination.hidden{display:none!important}
